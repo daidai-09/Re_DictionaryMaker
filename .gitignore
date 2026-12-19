@@ -1,0 +1,23 @@
+# 自分の辞書データ・設定・バックアップ・読み込んだフォント (公開しない)
+dictionary.db
+*.db
+system.config
+backups/
+fonts/
+
+# ビルド生成物
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / エディタ
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
