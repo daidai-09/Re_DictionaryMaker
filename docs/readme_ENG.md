@@ -1,8 +1,7 @@
 ========================================================================
 
-###### &#x20; Re Dictionary Maker  v1.0   User Manual
-
-###### &#x20; A basic dictionary app for building your own dictionary
+Re Dictionary Maker  v1.0   User Manual
+A basic dictionary app for building your own dictionary
 
 ========================================================================
 
