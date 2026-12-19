@@ -60,12 +60,6 @@ build.bat
 - [取扱説明書 (日本語)](https://github.com/daidai-09/Re_DictionaryMaker/edit/main/docs/readme_JPN.md)
 - [User Manual (English)](https://github.com/daidai-09/Re_DictionaryMaker/edit/main/docs/readme_ENG.md)
 
-### 旧バージョンの辞書をお使いの方へ
-
-Dictionary Maker (v1.0 / v2.0) や Re.DicSearcher (v6 / v7) の辞書は、そのまま開けます。
-初めて開いたときに自動で新しい形式へ変換し、変換前のコピーを `*_before_ReDic_v1.0.db` として残します。
-新しい形式に変換した辞書は、古いアプリでは開けません。
-
 ### 既知の制限
 
 - **Undo / Redo** は、編集中のフォームの中だけです(保存済みの内容や削除した単語は戻せません)
@@ -156,12 +150,6 @@ are created in the same folder. The app cannot start from a read-only folder or 
 
 - [取扱説明書 (日本語)](https://github.com/daidai-09/Re_DictionaryMaker/edit/main/docs/readme_JPN.md)
 - [User Manual (English)](https://github.com/daidai-09/Re_DictionaryMaker/edit/main/docs/readme_ENG.md)
-
-### Coming from an older version
-
-Dictionaries from Dictionary Maker (v1.0 / v2.0) and Re.DicSearcher (v6 / v7) open as they are. The first time you
-open one, it is converted to the new format automatically, and a copy from before the conversion is kept as
-`*_before_ReDic_v1.0.db`. A converted dictionary cannot be opened by the old apps.
 
 ### Known limitations
 
