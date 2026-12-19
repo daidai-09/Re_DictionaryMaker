@@ -1,0 +1,13 @@
+[JPN]
+# 実行に必須のものはありません (Python 3.9 以上 + 標準ライブラリの tkinter だけで動きます)。
+# 下の Pillow は「あると便利」なオプションです:
+#   ・JPEG / WEBP の画像を表示できる
+#   ・大きな画像を、辞書ファイルに入れる前に自動で縮小できる (最大辺 1600px)
+Pillow>=10.0
+
+[ENG]
+# Nothing is required to run the programme (it works with Python 3.9 or later and the standard tkinter library alone).
+# The Pillow library listed below is an optional extra that is ‘useful to have’:
+#   ・Allows you to display JPEG and WEBP images
+#   ・Automatically resizes large images before adding them to the dictionary file (maximum side length 1600px)
+Pillow>=10.0
