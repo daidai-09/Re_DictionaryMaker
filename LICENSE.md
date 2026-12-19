@@ -10,7 +10,6 @@ repository above, and "the Author" means the copyright holder named above.)
 The English text below is the binding version. A Japanese reference
 translation follows it.
 
-=============================================================
 ENGLISH (binding)
 =============================================================
 
@@ -76,7 +75,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-=============================================================
 日本語(参考訳 / 解釈に違いがある場合は英語版を優先します)
 =============================================================
 
