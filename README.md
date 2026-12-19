@@ -102,7 +102,7 @@ redic/
 
 ### ライセンス
 
-[LICENSE](LICENSE) を参照してください。
+[LICENSE](LICENSE.md) を参照してください。
 
 ---
 
@@ -199,4 +199,4 @@ redic/
 
 ### License
 
-See [LICENSE](LICENSE).
+See [LICENSE](LICENSE.md).
