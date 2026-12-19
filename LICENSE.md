@@ -1,9 +1,9 @@
 Re Dictionary Maker — License
 MIT License with Additional Terms
 
-Copyright (c) 2026 [YOUR NAME]
+Copyright (c) 2026 [daidai-09]
 
-Original repository: [https://github.com/YOUR-USER/ReDictionaryMaker]
+Original repository: [https://github.com/daidai-09/Re_DictionaryMaker]
 (In this license, "Issue" means a GitHub Issue opened in the original
 repository above, and "the Author" means the copyright holder named above.)
 
@@ -83,9 +83,9 @@ SOFTWARE.
 Re Dictionary Maker — ライセンス
 MIT ライセンス + 追加条項
 
-Copyright (c) 2026 [YOUR NAME]
+Copyright (c) 2026 [daidai-09]
 
-元のリポジトリ: [https://github.com/YOUR-USER/ReDictionaryMaker]
+元のリポジトリ: [https://github.com/daidai-09/Re_DictionaryMaker]
 (このライセンスでいう「Issue」は上記の元のリポジトリで作成する GitHub の
 Issue を、「作者」は上記の著作権者を指します。)
 
