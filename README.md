@@ -57,8 +57,8 @@ build.bat
 
 ### ドキュメント
 
-- [取扱説明書 (日本語)](https://github.com/daidai-09/Re_DictionaryMaker/edit/main/docs/readme_JPN.md)
-- [User Manual (English)](https://github.com/daidai-09/Re_DictionaryMaker/edit/main/docs/readme_ENG.md)
+- [取扱説明書 (日本語)](https://github.com/daidai-09/Re_DictionaryMaker/main/docs/readme_JPN.md)
+- [User Manual (English)](https://github.com/daidai-09/Re_DictionaryMaker/main/docs/readme_ENG.md)
 
 ### 既知の制限
 
@@ -96,7 +96,7 @@ redic/
 
 ### ライセンス
 
-[LICENSE](LICENSE.md) を参照してください。
+[LICENSE](main/LICENSE.md) を参照してください。
 
 ---
 
@@ -148,8 +148,8 @@ are created in the same folder. The app cannot start from a read-only folder or 
 
 ### Documentation
 
-- [取扱説明書 (日本語)](https://github.com/daidai-09/Re_DictionaryMaker/edit/main/docs/readme_JPN.md)
-- [User Manual (English)](https://github.com/daidai-09/Re_DictionaryMaker/edit/main/docs/readme_ENG.md)
+- [取扱説明書 (日本語)](https://github.com/daidai-09/Re_DictionaryMaker/main/docs/readme_JPN.md)
+- [User Manual (English)](https://github.com/daidai-09/Re_DictionaryMaker/main/docs/readme_ENG.md)
 
 ### Known limitations
 
@@ -187,4 +187,4 @@ redic/
 
 ### License
 
-See [LICENSE](LICENSE.md).
+See [LICENSE](main/LICENSE.md).
