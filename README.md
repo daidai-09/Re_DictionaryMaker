@@ -50,7 +50,7 @@ pip install pyinstaller pillow
 build.bat
 ```
 
-`dist\ReDictionaryMaker_v1.exe` ができます。配布済みの `.exe` は [Releases](../../releases) にあります。
+`dist\ReDictionaryMaker_v1.exe` ができます。配布済みの `.zip` は [Releases](../../releases) にあります。
 
 初回起動時に、同じフォルダに `dictionary.db`(辞書)、`system.config`(設定)、`backups\`(自動バックアップ)が作られます。
 フォルダが読み取り専用、または ZIP の中だと起動できません。展開してからお使いください。
@@ -141,7 +141,7 @@ pip install pyinstaller pillow
 build.bat
 ```
 
-This creates `dist\ReDictionaryMaker_v1.exe`. Prebuilt files are available under [Releases](../../releases).
+This creates `dist\ReDictionaryMaker_v1.exe`. ZIP files are available under [Releases](../../releases).
 
 On first launch, `dictionary.db` (your dictionary), `system.config` (settings) and `backups\` (automatic backups)
 are created in the same folder. The app cannot start from a read-only folder or from inside a ZIP file — extract it first.
