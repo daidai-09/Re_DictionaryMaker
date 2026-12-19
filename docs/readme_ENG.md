@@ -1,29 +1,14 @@
-========================================================================
-
 Re Dictionary Maker  v1.0   User Manual
 A basic dictionary app for building your own dictionary
-
 ========================================================================
 
-
-
-Note on screen names: this manual uses the names shown when the app is set
-
-to English (Settings -> UI Language -> English; applied after a restart).
-
+Note on screen names: this manual uses the names shown when the app is set to English (Settings -> UI Language -> English; applied after a restart).
 Where the Japanese UI differs, the Japanese name is not repeated here.
 
-
-
-
-
 ■ 1. About this app
+------------------------------------------------------------------------
 
-\------------------------------------------------------------------------
-
-Re Dictionary Maker is a desktop app for building, searching and growing a
-
-dictionary of your own. The same workflow covers uses such as:
+Re Dictionary Maker is a desktop app for building, searching and growing a dictionary of your own. The same workflow covers uses such as:
 
 
 
@@ -50,8 +35,7 @@ By switching cartridges, one app can handle several dictionaries.
 
 
 ■ 2. Requirements and starting the app
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 \- Windows 10 / 11 (64-bit)
 
@@ -98,8 +82,7 @@ On first launch, the following are created automatically in the same folder:
 
 
 ■ 3. Reading the screen
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 The window is split into left and right halves.
 
@@ -142,8 +125,7 @@ At the bottom, SYSTEM LOG shows the result of your actions.
 
 
 ■ 4. Keyboard shortcuts
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 &#x20; Ctrl+M      switch between READ / WRITE mode
 
@@ -174,8 +156,7 @@ At the bottom, SYSTEM LOG shows the result of your actions.
 
 
 ■ 5. Registering words
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 1\. Press the \[MODE] button (or Ctrl+M) to enter WRITE mode.
 
@@ -294,8 +275,7 @@ is modified.
 
 
 ■ 6. Links and related words
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 Enclose a word in \[ ] inside a meaning, example or note to make it a link.
 
@@ -342,8 +322,7 @@ How links are matched is chosen in Settings under "Link Match":
 
 
 ■ 7. Searching, filtering and sorting
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 ■ 7-1. Searching
 
@@ -454,8 +433,7 @@ When there are 0 results, "Did you mean" suggestions appear as buttons.
 
 
 ■ 8. Advanced settings (sort order, parts of speech, labels, fonts)
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 Open it with CONFIG -> \[Advanced settings] button. It has 4 tabs.
 
@@ -598,8 +576,7 @@ save them.)
 
 
 ■ 9. Images, audio and IPA
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 ■ 9-1. Media (image and audio attachments)
 
@@ -650,8 +627,7 @@ save them.)
 
 
 ■ 10. Saving, undo and backups
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 ■ 10-1. Unsaved-changes warning
 
@@ -718,8 +694,7 @@ save them.)
 
 
 ■ 11. Managing cartridges (dictionary files)
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 From the CARTRIDGE button:
 
@@ -802,8 +777,7 @@ From the CARTRIDGE button:
 
 
 ■ 12. Health check (CHECK)
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 Lists gaps and irregularities in the dictionary. Double-click an item to open
 
@@ -822,8 +796,7 @@ that word.
 
 
 ■ 13. Settings (CONFIG)
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 &#x20; UI Theme         Dark / Light (applied immediately)
 
@@ -862,8 +835,7 @@ Settings are saved in system.config.
 
 
 ■ 14. Files
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 &#x20; run.py             startup file
 
@@ -914,8 +886,7 @@ Settings are saved in system.config.
 
 
 ■ 15. Troubleshooting (Q\&A)
-
-\------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 Q. The app does not start / "Could not open the dictionary database" appears.
 
@@ -983,7 +954,7 @@ A. Saving and deleting cannot be undone. You can restore from a backup in the
 
 ========================================================================
 
-&#x20; Re Dictionary Maker v1.0
+Re Dictionary Maker v1.0
 
 ========================================================================
 
