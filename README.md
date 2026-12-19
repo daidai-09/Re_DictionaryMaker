@@ -57,8 +57,8 @@ build.bat
 
 ### ドキュメント
 
-- [取扱説明書 (日本語)](docs/ReDictionaryMaker_Manual.txt)
-- [User Manual (English)](docs/ReDictionaryMaker_Manual_EN.txt)
+- [取扱説明書 (日本語)](https://github.com/daidai-09/Re_DictionaryMaker/edit/main/docs/readme_JPN.md)
+- [User Manual (English)](https://github.com/daidai-09/Re_DictionaryMaker/edit/main/docs/readme_ENG.md)
 
 ### 旧バージョンの辞書をお使いの方へ
 
@@ -154,8 +154,8 @@ are created in the same folder. The app cannot start from a read-only folder or 
 
 ### Documentation
 
-- [取扱説明書 (Japanese)](docs/ReDictionaryMaker_Manual.txt)
-- [User Manual (English)](docs/ReDictionaryMaker_Manual_EN.txt)
+- [取扱説明書 (日本語)](https://github.com/daidai-09/Re_DictionaryMaker/edit/main/docs/readme_JPN.md)
+- [User Manual (English)](https://github.com/daidai-09/Re_DictionaryMaker/edit/main/docs/readme_ENG.md)
 
 ### Coming from an older version
 
